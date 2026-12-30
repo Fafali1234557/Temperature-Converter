@@ -1,11 +1,12 @@
-let a = ((celsius * 9/5) + 32);
+
 function celsiusToFahrenheit(celsius){
+    let a = (celsius * 9/5) + 32;
     return  a ;
 
 }
- let b = ((fahrenheit - 32) * 5/9)
+
 function fahrenheitToCelsius(fahrenheit){
- 
+    let b = (fahrenheit - 32) * 5/9
     return b ;
 }
 function formatTemperature(value, unit){
