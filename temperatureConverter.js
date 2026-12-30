@@ -15,8 +15,7 @@ function formatTemperature(value, unit){
     } else {
         return celsiusToFahrenheit(value) + ' F';
     }
-}
-const fahrenheit = celsiusToFahrenheit(25);
+}const fahrenheit = celsiusToFahrenheit(25);
 console.log(formatTemperature(fahrenheit, 'F'));
 
 const celsius = fahrenheitToCelsius(68);
